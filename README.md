@@ -7,6 +7,7 @@
 <h4>
 
 A clean, reproducible build of RetroArch for the TrimUI Brick and Smart Pro.
+
 </h4>
 
 ## [Download this in Pak Store!](https://github.com/UncleJunVIP/nextui-pak-store)
@@ -15,7 +16,6 @@ A clean, reproducible build of RetroArch for the TrimUI Brick and Smart Pro.
 ![GitHub Release](https://img.shields.io/github/v/release/UncleJunVIP/retroarch-tg5040?sort=semver&style=for-the-badge&color=007C77)
 ![GitHub Repo stars](https://img.shields.io/github/stars/UncleJunVip/retroarch-tg5040?style=for-the-badge&color=007C77)
 ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/UncleJunVIP/retroarch-tg5040/total?style=for-the-badge&label=Total%20Downloads&color=007C77)
-
 
 </div>
 
@@ -71,6 +71,7 @@ The system currently builds support for the following platforms. Each is a separ
 ### Other
 
 - **DOSBox** (dosbox)
+- **ScummVM** (scummvm)
 
 ### Sega
 
